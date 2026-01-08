@@ -1,0 +1,142 @@
+{
+	"info": {
+		"_postman_id": "830c7b1a-1dd5-44b7-99b4-caad6af2123e",
+		"name": "Candidate Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "23533915"
+	},
+	"item": [
+		{
+			"name": "Metrics Candidate",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "admin123",
+						"username": "admin"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "http://18.119.14.49:8080/candidates/metrics"
+			},
+			"response": []
+		},
+		{
+			"name": "List Candidates",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "admin123",
+						"username": "admin"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "http://18.119.14.49:8080/candidates"
+			},
+			"response": []
+		},
+		{
+			"name": "Create Candidate",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "admin123",
+						"username": "admin"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Carlos\",\r\n  \"lastName\": \"Ramírez\",\r\n  \"age\": 40,\r\n  \"birthDate\": \"1984-01-05\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://18.119.14.49:8080/candidates"
+			},
+			"response": []
+		},
+		{
+			"name": "Error Logic of Bussiness 1",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "admin123",
+						"username": "admin"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Luis\",\r\n  \"lastName\": \"Gonzales\",\r\n  \"age\": 25,\r\n  \"birthDate\": \"2026-01-06\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://18.119.14.49:8080/candidates"
+			},
+			"response": []
+		},
+		{
+			"name": "Error Logic of Bussiness 2",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "admin123",
+						"username": "admin"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Luis\",\r\n  \"lastName\": \"Gonzales\",\r\n  \"age\": 50,\r\n  \"birthDate\": \"2026-01-30\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://18.119.14.49:8080/candidates"
+			},
+			"response": []
+		},
+		{
+			"name": "Error Validation",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "admin123",
+						"username": "admin"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  //\"name\": null,\r\n  //\"lastName\": \"Gonzales\",\r\n  \"age\": \"\",\r\n  \"birthDate\": \"2026-01-06\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://18.119.14.49:8080/candidates"
+			},
+			"response": []
+		}
+	]
+}

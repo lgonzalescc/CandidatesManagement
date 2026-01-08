@@ -1,0 +1,7 @@
+CREATE TABLE candidates (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  last_name VARCHAR(100) NOT NULL,
+  age INT NOT NULL,
+  birth_date DATE NOT NULL
+);
